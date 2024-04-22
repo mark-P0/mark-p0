@@ -14,34 +14,13 @@
 
 </div>
 
-&nbsp;
+I am a **web & software developer** who studied  _computer engineering_. My preferred languages are 💾 TypeScript and Python, though I also know a little bit of ⚡ C# and Rust. 
 
-###### 🌱 I'M LOOKING FOR OPPORTUNITIES ON...
-
-- Web development
-  - Both _frontend_ and _backend_
-  - But preferably _backend_ (NodeJS)
-- Data science
-  - Python
-- Open-source contributions
-  > I'm always open for giving back to the community!
-
-###### 💬 ASK ME ABOUT...
-
-- `.jsx` | `.tsx`
-- `.js` | `.ts`
-- `.py`
-
-###### ⚡ FUN FACT...
-
-- I'm a frustrated 😫 guitar player 🎸 (_acoustic_)
-- I like singing 🎤 but singing does not like me 🥲
+Outside of coding, my interests are currently in 🎸 music and hobbyist electronics, as well as 👨‍💻 general computer tinkering. Maybe someday I will get into [personal] audio production. 😄
 
 &nbsp;
 
-> _Let everything be alright._
->
-> ― Mark
+### 👇 Check out my pinned profile projects! 
 
 <!--
 **mark-P0/mark-p0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
