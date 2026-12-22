@@ -20,7 +20,7 @@ Outside of coding, my interests are currently in 🎸 music and hobbyist electro
 
 &nbsp;
 
-### 👇 Check out my pinned profile projects! 
+## 👇 Check out my pinned profile projects! 
 
 <!--
 **mark-P0/mark-p0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
